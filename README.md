@@ -10,7 +10,7 @@
 - `assets/style.css`：字体、颜色、间距与移动端布局。
 - `assets/favicon.svg`：浏览器图标。
 - `assets/profile.jpg`：本人提供的个人照片；桌面端显示在简介右侧，手机端显示在姓名上方。
-- `assets/logos/`：阿里巴巴集团、浙江大学和东北大学的官网标识，用于实习与教育条目；来源见 `assets/logos/SOURCES.md`。
+- `assets/logos/`：Qwen、浙江大学和东北大学的官网标识，用于实习与教育条目；来源见 `assets/logos/SOURCES.md`。
 - `assets/figures/`：五篇论文的主图与预览缩略图（CCOPD 使用第 5 页 Figure 3，ParticleGS 使用第 3 页 Figure 2，其余使用 Figure 1）；图源与裁切信息见 `assets/figures/SOURCES.md`。
 - `sitemap.xml`：更新页面时同步修改 `lastmod`。
 
@@ -23,6 +23,8 @@
 论文区优先按桌面端设计：左侧约 286px 的主图，右侧标题、状态、作者角色和简介。点击主图可在新标签页打开高清 PNG；小屏改为上下排版。预览图按原比例完整展示，页面只加载较小的缩略图，点击时才加载高清图。
 
 2026-11-30 根据本人提供的信息新增实习经历：阿里巴巴千问事业部 Mos 实验室，AI 应用算法工程师（实习）。英文板块为 Internship Experience，位于合作论文之后、教育背景之前；状态仅标注 Present，尚未提供入职日期或项目细节。主页继续不显示 GitHub 个人及仓库链接。
+
+实习条目使用 Qwen 官网图标并突出显示 QWEN 标题，Alibaba、千问事业部和 Mos 实验室作为次级说明。
 
 ## 本地预览
 
