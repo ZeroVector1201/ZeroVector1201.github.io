@@ -1,8 +1,8 @@
 # Zizhuo Lin · 林子卓
 
-简洁的个人学术主页，地址：https://zerovector1201.github.io/ZizhuoLin.github.io/ 。
+简洁的个人学术主页，地址：https://zerovector1201.github.io/ 。
 
-纯 HTML + CSS，无构建依赖、远程字体、追踪脚本或 JavaScript。论文的“Method & results”使用浏览器原生折叠面板，支持键盘操作。页面适配桌面与手机。
+主页使用纯 HTML + CSS，无构建依赖、远程字体、追踪脚本或 JavaScript。旧地址入口仅使用一段跳转脚本保留查询参数和板块锚点，并提供禁用 JavaScript 时的自动跳转。论文的“Method & results”使用浏览器原生折叠面板，支持键盘操作。页面适配桌面与手机。
 
 ## 修改内容
 
@@ -13,6 +13,7 @@
 - `assets/logos/`：Qwen、浙江大学和东北大学的官网标识，用于实习与教育条目；来源见 `assets/logos/SOURCES.md`。
 - `assets/figures/`：五篇论文的主图与预览缩略图（CCOPD 使用第 5 页 Figure 3，ParticleGS 使用第 3 页 Figure 2，其余使用 Figure 1）；图源与裁切信息见 `assets/figures/SOURCES.md`。
 - `sitemap.xml`：更新页面时同步修改 `lastmod`。
+- `ZizhuoLin.github.io/index.html`：原项目主页地址的跳转入口，指向根主页并保留查询参数及板块锚点。
 
 内容依据工作区的本人简历整理。论文作者角色与状态沿用该简历；页面中的姓名行用于说明本人贡献角色，不是完整作者名单。论文公开后，可在对应 `article` 中补充完整作者与 Paper / Code 链接。
 
@@ -38,12 +39,14 @@ python -m http.server 4173 --bind 127.0.0.1
 
 ## GitHub Pages 托管
 
-这个目录是 `ZeroVector1201/ZizhuoLin.github.io` 仓库的独立克隆。
+这个目录对应 `ZeroVector1201/ZeroVector1201.github.io` 仓库，保留迁移前的完整提交历史。
 
 1. 将更改提交并推送至该仓库的 `main` 分支。
 2. 在仓库 **Settings → Pages → Build and deployment**，选择 **Deploy from a branch**。
 3. 选择 **main** 与 **/ (root)** 并保存。若已有该配置，无需重复设置。
-4. 等待 GitHub Pages 部署完成，访问 `https://zerovector1201.github.io/ZizhuoLin.github.io/`。
+4. 等待 GitHub Pages 部署完成，访问 `https://zerovector1201.github.io/`。
+
+2026-11-30 将当前新版迁移到根地址。原地址 `https://zerovector1201.github.io/ZizhuoLin.github.io/` 由同一仓库中的兼容入口自动跳转，不再维护第二份主页。页面的 canonical、Open Graph 地址及站点地图均使用根地址。
 
 站点入口保留在仓库根目录，适配现有主页的分支发布方式；`.nojekyll` 让文件以静态资源发布，无需另建工作流。请仅推送此目录，不要将上层简历工作区纳入网站仓库。
 
