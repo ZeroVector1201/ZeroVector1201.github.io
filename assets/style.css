@@ -73,11 +73,11 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .paper-details { margin-top: 11px; padding: 17px 20px; border-left: 2px solid #b7c9da; background: var(--soft); font-size: 14px; color: #45515d; }
 .paper-details p + p { margin-top: 11px; }
 .experience { margin-top: 44px; }
-.experience-entry { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 28px; padding: 26px 0 2px; }
-.experience-period { color: var(--blue); font-size: 14px; }
+.experience-entry { padding: 26px 0 2px; }
+.experience-period { white-space: nowrap; }
 .experience-entry h3 { font-size: 18px; font-weight: 600; line-height: 1.5; }
-.experience-entry .qwen-title { color: var(--blue); font-size: 22px; font-weight: 700; letter-spacing: .04em; }
-.experience-team { margin-top: 4px; font-size: 14px; color: var(--muted); }
+.experience-entry .qwen-title { color: var(--blue); font-size: 20px; font-weight: 700; letter-spacing: -.01em; text-wrap: pretty; }
+.experience-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin-top: 3px; font-size: 14px; color: var(--muted); }
 .experience-role { margin-top: 9px; font-size: 16px; }
 .experience-original { margin-top: 10px; color: var(--muted); font-size: 14px; }
 .institution-entry { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 18px; align-items: start; }
@@ -139,7 +139,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .paper-description { font-size: 13px; }
   .paper-details { padding: 14px; font-size: 13px; }
   .experience { margin-top: 32px; }
-  .experience-entry { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 22px; }
+  .experience-entry { padding-top: 22px; }
   .institution-entry { grid-template-columns: 44px minmax(0, 1fr); gap: 14px; }
   .institution-mark { width: 44px; height: 44px; }
   .institution-logo { width: 42px; height: 42px; }
