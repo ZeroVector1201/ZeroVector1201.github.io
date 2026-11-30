@@ -24,7 +24,7 @@
 
 2026-11-30 根据本人提供的信息新增实习经历：阿里巴巴千问事业部 Mos 实验室，AI 应用算法工程师（实习）。英文板块为 Internship Experience，位于合作论文之后、教育背景之前；状态仅标注 Present，尚未提供入职日期或项目细节。主页继续不显示 GitHub 个人及仓库链接。
 
-实习条目使用 Qwen 官网图标并突出显示“Qwen事业部”标题，Alibaba、千问事业部和 Mos 实验室作为次级说明。
+实习条目使用 Qwen 官网图标并突出显示“Qwen Business Unit · Mos Lab”标题，Alibaba 作为次级说明。
 
 ## 本地预览
 
