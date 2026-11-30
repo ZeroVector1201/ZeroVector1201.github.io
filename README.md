@@ -10,6 +10,7 @@
 - `assets/style.css`：字体、颜色、间距与移动端布局。
 - `assets/favicon.svg`：浏览器图标。
 - `assets/profile.jpg`：本人提供的个人照片；桌面端显示在简介右侧，手机端显示在姓名上方。
+- `assets/logos/`：阿里巴巴集团、浙江大学和东北大学的官网标识，用于实习与教育条目；来源见 `assets/logos/SOURCES.md`。
 - `assets/figures/`：五篇论文的主图与预览缩略图（CCOPD 使用第 5 页 Figure 3，ParticleGS 使用第 3 页 Figure 2，其余使用 Figure 1）；图源与裁切信息见 `assets/figures/SOURCES.md`。
 - `sitemap.xml`：更新页面时同步修改 `lastmod`。
 

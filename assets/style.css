@@ -79,6 +79,12 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .experience-team { margin-top: 4px; font-size: 14px; color: var(--muted); }
 .experience-role { margin-top: 9px; font-size: 16px; }
 .experience-original { margin-top: 10px; color: var(--muted); font-size: 14px; }
+.institution-entry { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 18px; align-items: start; }
+.institution-mark { display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; overflow: hidden; flex-shrink: 0; background: #fff; }
+.institution-logo { display: block; width: 52px; height: 52px; flex-shrink: 0; object-fit: contain; }
+.institution-logo--alibaba { width: 32px; height: 32px; border-radius: 5px; }
+.institution-logo--zju { width: 72px; height: 72px; object-fit: cover; }
+.institution-info { min-width: 0; }
 .background-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 70px; margin-top: 45px; }
 .background-grid h2 { font-size: 26px; }
 .education-entry { margin-top: 24px; font-size: 14px; }
@@ -134,6 +140,11 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
   .paper-details { padding: 14px; font-size: 13px; }
   .experience { margin-top: 32px; }
   .experience-entry { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 22px; }
+  .institution-entry { grid-template-columns: 44px minmax(0, 1fr); gap: 14px; }
+  .institution-mark { width: 44px; height: 44px; }
+  .institution-logo { width: 42px; height: 42px; }
+  .institution-logo--alibaba { width: 32px; height: 32px; }
+  .institution-logo--zju { width: 58px; height: 58px; }
   .background-grid { grid-template-columns: 1fr; gap: 37px; margin-top: 27px; }
   .contact { margin-top: 40px; }
   .site-footer { flex-direction: column; gap: 4px; padding-bottom: 24px; }
